@@ -2,6 +2,24 @@
 __pycache__/
 *.pyc
 .idea/
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# PyCharm settings
+.idea/
+
+# Unnecessary aircraft reference datasets
+Aircraft_Capacity_Reference.csv
+Aircraft_Type_Summary.csv
+Aircraft_Types_For_Classification.csv
+
 
 
 
