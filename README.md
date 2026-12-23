@@ -97,4 +97,70 @@ Manufacturers are compared using their average injury fractions, with minimum ob
 
 A similar analysis is conducted for large aircraft to investigate differences in passenger injury outcomes.
 
-The results provide a comparative view
+The results provide a comparative view  of injury patterns across manufacturers.
+
+6.4 Weather Conditions and Accident Outcomes
+
+Weather conditions are examined to investigate their relationship with aircraft destruction and passenger injury rates.
+
+This analysis helps identify whether recorded accident outcomes vary across different weather categories.
+
+6.5 Number of Engines and Accident Outcomes
+
+The analysis investigates whether accident destruction rates and injury fractions differ across aircraft with different engine configurations.
+
+This provides additional context when evaluating aircraft characteristics and associated accident outcomes.
+
+7. Key Findings
+
+The project uses descriptive statistics and visualizations to identify patterns in historical accident records.
+
+The main findings are presented through:
+
+Differences in aircraft destruction rates across manufacturers.
+
+Comparisons of injury distributions between small and large aircraft.
+
+Variations in accident outcomes across weather conditions.
+
+Differences in accident outcomes across engine configurations.
+
+These findings should be interpreted as historical associations rather than proof that a particular aircraft characteristic directly causes an accident outcome.
+
+8. Business Recommendations
+
+Based on the analysis, the aviation investment company should:
+
+Consider multiple safety indicators when evaluating aircraft manufacturers.
+
+Assess passenger injury outcomes alongside aircraft destruction rates.
+
+Evaluate aircraft size and engine configuration as part of a broader aircraft risk assessment.
+
+Consider operational conditions, particularly weather-related risks.
+
+Investigate aircraft models with consistently favorable historical safety indicators.
+
+Conduct additional technical, financial, and regulatory assessments before making purchasing decisions.
+
+No aircraft should be selected solely on the basis of historical accident statistics.
+
+9. Tools and Technologies
+
+The project uses:
+
+Python – Programming language.
+
+Pandas – Data manipulation and analysis.
+
+NumPy – Numerical operations and data processing.
+
+Matplotlib – Data visualization.
+
+Seaborn – Statistical data visualization.
+
+Jupyter Notebook – Interactive analysis and documentation.
+
+PyCharm – Development environment.
+
+Git and GitHub – Version control and project hosting.
